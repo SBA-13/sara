@@ -1,0 +1,44 @@
+/*import font CDN Link*/
+@import url(https://fonts.googleapis.com/css2?family=Poppins%3Awght%40100%3B200%3B300%3B400%3B500%3B600&display=swap%27%29%3B);
+*{  
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    border: none;
+    outline: none
+}
+:root{
+    --bg-color: black;
+    --secound-bg-color:black;
+    --text-color:aqua;
+    --main-color:white;
+    --text-color2:white;
+}
+html{
+    font-size:60%;
+    overflow-x: hidden;
+}
+body{
+    background: var(--bg-color);
+    color: var(--text-color2);
+    margin: 20px;
+    position: fixed;
+    top: 30%;
+    left: 0;
+    width: 100%;
+    padding: 2rem 15%;   
+   backdrop-filter: blur(10px);
+   display:flex;
+   justify-content:space-between;
+   align-items:stretch;
+
+}
+
+span{
+    background: linear-gradient(to left top,white,aqua);
+    background-clip:text ;
+    color:aqua;
+}
